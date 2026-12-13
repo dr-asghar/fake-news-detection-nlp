@@ -1,4 +1,4 @@
-# Fake News Detection Using RoBERTa and BiLSTM
+# Fake News Detection Using RoBERTa and BiLSTM Model for Headline-Level 
 
 ## 1. Project Overview
 
